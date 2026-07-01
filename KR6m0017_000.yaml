@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6m0017/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百字論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T30/T30n1572.xml
+    old_id: T30n1572
+hash: sha256:c7fd31d9eb99a3c5f2fe3c46a4d6531facbf26c5cb75dfdff200da8f27f78437
