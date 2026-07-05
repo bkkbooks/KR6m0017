@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6m0017_000.yaml, hash: 'sha256:c7fd31d9eb99a3c5f2fe3c46a4d6531facbf26c5cb75dfdff200da8f27f78437'}
-  - {seq: 1, filename: KR6m0017_001.yaml, hash: 'sha256:88ce781fcf642ceaf036d50a0c886d36655355ba8d11e076c3698e081e840c77'}
+  - {seq: 1, filename: KR6m0017_001.yaml, hash: 'sha256:4ad6012451580969b82c4304aba7c6095e2272767f92a0a922dc673d38c0aab0'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6m0017_001.markers.yaml, hash: 'sha256:36579f4acd24dd6f77ef05f956045baf69d5f3035223af1e0d7bf51263c3c878'}
+  - {seq: 0, role: markers, filename: assets/KR6m0017_000.markers.yaml, hash: 'sha256:6faf54d854c8d3717132a6c0713499c92b2165d7d2302dbfdf5937925d2003da'}
+  - {seq: 1, role: markers, filename: assets/KR6m0017_001.markers.yaml, hash: 'sha256:ead26a9fb1f7205d765ace213e8bb1f7e03fe352fb2ffc6cf4c5757145a4e9fd'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 百字論一卷
   type: juan
   level: 1
-hash: sha256:d6949c23f91e95995dd46d0d18a285217d40128e0b087f4b90b017d0468f7b4a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6b4d5e1ed4231617bb632f19ff1d785c0b35b3d2be5bb201b3d93e73598adf7b
