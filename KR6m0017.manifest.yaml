@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6m0017/v1
 canonical_location: https://kanripo.org/bkk/KR6m0017/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 百字論
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6m0017_000.yaml, hash: 'sha256:c7fd31d9eb99a3c5f2fe3c46a4d6531facbf26c5cb75dfdff200da8f27f78437'}
-  - {seq: 1, filename: KR6m0017_001.yaml, hash: 'sha256:4ad6012451580969b82c4304aba7c6095e2272767f92a0a922dc673d38c0aab0'}
+  - {seq: 1, filename: KR6m0017_001.yaml, hash: 'sha256:645b1823c0f6ffb24ed3877958313e5c24fea540e519b46acd5c0d8efff901be'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6m0017_000.markers.yaml, hash: 'sha256:6faf54d854c8d3717132a6c0713499c92b2165d7d2302dbfdf5937925d2003da'}
-  - {seq: 1, role: markers, filename: assets/KR6m0017_001.markers.yaml, hash: 'sha256:ead26a9fb1f7205d765ace213e8bb1f7e03fe352fb2ffc6cf4c5757145a4e9fd'}
+  - {seq: 1, role: markers, filename: assets/KR6m0017_001.markers.yaml, hash: 'sha256:5e211fd98f3593f5b61e5bf0cd6bce430f39aec7e93d41d7ff9f0da7649b9dbe'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 百字論一卷
   type: juan
   level: 1
-hash: sha256:6b4d5e1ed4231617bb632f19ff1d785c0b35b3d2be5bb201b3d93e73598adf7b
+hash: sha256:e21ca00af1306b6f327d7955a52124e776679fd73a7004205758e00338a91393
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
